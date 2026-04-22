@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Login</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="center-screen">
+
+<div class="card">
+
+<div class="login-title">
+Acesso ao Sistema
+</div>
+
+<form method="post">
+
+<input class="input" type="password" name="senha" placeholder="Digite a senha">
+
+<button class="button" type="submit">
+Entrar
+</button>
+
+</form>
+
+<div class="error">
+{{erro}}
+</div>
+
+</div>
+
+</div>
+
+</body>
+
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Consulta CPF</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="app-card">
+
+<div class="header">
+
+<div class="title">
+Validação de CPF
+</div>
+
+<a class="logout" href="/logout">
+Sair
+</a>
+
+</div>
+
+<form method="post">
+
+<textarea name="dados" placeholder="CPF
+DATA NASCIMENTO
+PARENTESCO">{{dados}}</textarea>
+
+<button class="submit-btn" type="submit">
+VALIDAR
+</button>
+
+</form>
+
+<div class="result-box" id="resultado">
+{{resultado}}
+</div>
+
+<button class="copy-btn" onclick="copiar()">
+Copiar Resultado
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function copiar(){
+
+const texto =
+document.getElementById("resultado").innerText
+
+navigator.clipboard.writeText(texto)
+
+alert("Resultado copiado")
+
+}
+
+</script>
+
+</body>
+
+</html>
